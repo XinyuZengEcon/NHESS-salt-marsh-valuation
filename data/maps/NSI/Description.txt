@@ -1,0 +1,1 @@
+NSI(2022) for GA: used to get the building information

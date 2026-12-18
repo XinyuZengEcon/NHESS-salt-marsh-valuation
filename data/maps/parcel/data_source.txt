@@ -1,0 +1,14 @@
+Historical Parcel Digest for Chatham County
+Savannah Area GIS Open Data
+Data updated: January 5, 2022
+Published Date: March 12, 2020
+
+https://data-sagis.opendata.arcgis.com/explore?tags=parcels
+
+Data variables: https://data-sagis.opendata.arcgis.com/datasets/SAGIS::parcel-digest-2019/about
+contains: sales price; land value; real estate value
+
+Parcel Digest 2021
+Historical Parcel Digests for Chatham County
+Data variables:https://data-sagis.opendata.arcgis.com/datasets/SAGIS::parcel-digest-2021/about
+only contains sales information

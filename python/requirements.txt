@@ -1,0 +1,11 @@
+numpy
+pandas
+openpyxl
+geopandas
+matplotlib
+matplotlib-scalebar
+contextily
+xyzservices
+rasterio
+shapely
+pyproj

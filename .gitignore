@@ -1,0 +1,12 @@
+output/
+.vscode/
+.DS_Store
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+__pycache__/
+*.pyc
+data/FEMA_Open_claim/
+data/Geographic_Data/storm/
+data/maps/NSI/*.gpkg
